@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml" fx:controller="myemailclient.NewHostViewController" prefWidth="480.0" prefHeight="320.0">
+    <top>
+        <Label text="Define New Host"
+               BorderPane.alignment="CENTER"/>
+    </top>
+    <center>
+        <GridPane hgap="15.0" vgap="10.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="15" right="20" bottom="10" left="20"/>
+            </padding>
+            <columnConstraints>
+                <ColumnConstraints prefWidth="110.0"/>
+                <ColumnConstraints prefWidth="110.0"/>
+                <ColumnConstraints prefWidth="90.0"/>
+                <ColumnConstraints prefWidth="110.0"/>
+            </columnConstraints>
+            <children>
+                <Label text="Receive protocol:"
+                       GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <VBox spacing="5.0"
+                      GridPane.rowIndex="0" GridPane.columnIndex="1">
+                    <children>
+                        <RadioButton fx:id="imapRadio" text="imap"/>
+                        <RadioButton fx:id="pop3Radio" text="pop3"/>
+                    </children>
+                </VBox>
+                <Label text="Receive port:"
+                       GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="receivePortField"
+                           GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                <Label text="Send port:"
+                       GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+                <TextField fx:id="sendPortField"
+                           GridPane.rowIndex="1" GridPane.columnIndex="3"/>
+                <Label text="Host addresses:"
+                       GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <Label text="To Receive:"
+                       GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="receiveHostField"
+                           GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                <Label text="To Send:"
+                       GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+                <TextField fx:id="sendHostField"
+                           GridPane.rowIndex="3" GridPane.columnIndex="3"/>
+                <Label text="Username:"
+                       GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <TextField fx:id="usernameField"
+                           GridPane.rowIndex="4" GridPane.columnIndex="1"
+                           GridPane.columnSpan="3"/>
+                <Label text="Password:"
+                       GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <PasswordField fx:id="passwordField"
+                               GridPane.rowIndex="5" GridPane.columnIndex="1"
+                               GridPane.columnSpan="3"/>
+            </children>
+        </GridPane>
+    </center>
+    <bottom>
+        <VBox spacing="5.0" BorderPane.alignment="CENTER">
+            <padding>
+                <Insets top="0" right="0" bottom="10" left="0"/>
+            </padding>
+            <children>
+                <Button text="Save" onAction="#onSave" maxWidth="80"/>
+                <Button text="Cancel" onAction="#onCancel" maxWidth="80"/>
+            </children>
+        </VBox>
+    </bottom>
+
+</BorderPane>

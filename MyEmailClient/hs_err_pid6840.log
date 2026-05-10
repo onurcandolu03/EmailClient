@@ -1,0 +1,273 @@
+#
+# A fatal error has been detected by the Java Runtime Environment:
+#
+#  EXCEPTION_ACCESS_VIOLATION (0xc0000005) at pc=0x000000006bb0a780, pid=6840, tid=0x00000000000052b0
+#
+# JRE version: Java(TM) SE Runtime Environment (8.0_111-b14) (build 1.8.0_111-b14)
+# Java VM: Java HotSpot(TM) 64-Bit Server VM (25.111-b14 mixed mode windows-amd64 compressed oops)
+# Problematic frame:
+# V  [jvm.dll+0x22a780]
+#
+# Failed to write core dump. Minidumps are not enabled by default on client versions of Windows
+#
+# If you would like to submit a bug report, please visit:
+#   http://bugreport.java.com/bugreport/crash.jsp
+#
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000000026b02800):  VMThread [stack: 0x0000000027b90000,0x0000000027c90000] [id=21168]
+
+siginfo: ExceptionCode=0xc0000005, reading address 0xffffffffffffffff
+
+Registers:
+RAX=0x0000000028854000, RBX=0x0000000000000000, RCX=0x0000000000000000, RDX=0x000000006beced28
+RSP=0x0000000027c8f9d0, RBP=0x000000000000000c, RSI=0x000000002884f6a0, RDI=0x010000002887e800
+R8 =0x0000000002a80000, R9 =0x0000000000000006, R10=0x0000000000000000, R11=0x0000000000000001
+R12=0x0000000000000000, R13=0x0000000000000000, R14=0x0000000000000000, R15=0x0000000000000010
+RIP=0x000000006bb0a780, EFLAGS=0x0000000000010206
+
+Top of Stack: (sp=0x0000000027c8f9d0)
+0x0000000027c8f9d0:   0000000000000002 000000000287c500
+0x0000000027c8f9e0:   0000000000000000 00000000000003e8
+0x0000000027c8f9f0:   0000000000000000 000000000287c500
+0x0000000027c8fa00:   000000000000000c 00006448c0a00c53
+0x0000000027c8fa10:   0000000000000000 000000006c0a2790
+0x0000000027c8fa20:   0000000000000000 0000000026b02800
+0x0000000027c8fa30:   000000000287c780 000000006bb2afbf
+0x0000000027c8fa40:   000000000287c780 0000000027c8fd70
+0x0000000027c8fa50:   0000000000000000 0000000000000000
+0x0000000027c8fa60:   0000000026b02800 0000000025445270
+0x0000000027c8fa70:   0000000026b02ae0 0000000026b02af0
+0x0000000027c8fa80:   0000000026b02bc8 00000000000000d8
+0x0000000027c8fa90:   0000000025445f30 0000000000000138
+0x0000000027c8faa0:   0000000027c8faa8 6e69747563657845
+0x0000000027c8fab0:   65706f204d562067 203a6e6f69746172
+0x0000000027c8fac0:   6942656c62616e45 6b636f4c64657361 
+
+Instructions: (pc=0x000000006bb0a780)
+0x000000006bb0a760:   f7 48 89 7c 24 30 45 85 ff 0f 8e 1f 01 00 00 48
+0x000000006bb0a770:   8b 5c 24 20 48 8b 3d 45 2a 5e 00 48 85 ff 74 32
+0x000000006bb0a780:   48 8b b7 78 02 00 00 8b 46 10 85 c0 75 13 48 8b
+0x000000006bb0a790:   ce e8 3a fa ff ff 44 8b 5e 10 45 85 db 74 02 ff 
+
+
+Register to memory mapping:
+
+RAX=0x0000000028854000 is a thread
+RBX=
+[error occurred during error reporting (printing register info), id 0xc0000005]
+
+Stack: [0x0000000027b90000,0x0000000027c90000],  sp=0x0000000027c8f9d0,  free space=1022k
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x22a780]
+V  [jvm.dll+0x24afbf]
+V  [jvm.dll+0x24b37e]
+V  [jvm.dll+0x29c43a]
+C  [msvcr100.dll+0x21d9f]
+C  [msvcr100.dll+0x21e3b]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8c53c]
+
+
+---------------  P R O C E S S  ---------------
+
+Java Threads: ( => current thread )
+  0x0000000028bd7000 JavaThread "Prism Font Disposer" daemon [_thread_blocked, id=15056, stack(0x0000000032f60000,0x0000000033060000)]
+  0x0000000028904000 JavaThread "Thread-3" daemon [_thread_in_native, id=13652, stack(0x0000000030aa0000,0x0000000030ba0000)]
+  0x00000000288d2000 JavaThread "JavaFX-Launcher" [_thread_blocked, id=9976, stack(0x0000000030ba0000,0x0000000030ca0000)]
+  0x0000000028854000 JavaThread "JavaFX Application Thread" [_thread_blocked, id=2336, stack(0x0000000029eb0000,0x0000000029fb0000)]
+  0x010000002887e800 
+[error occurred during error reporting (printing all threads), id 0xc0000005]
+
+VM state:synchronizing (normal execution)
+
+VM Mutex/Monitor currently owned by a thread:  ([mutex/lock_event])
+[0x000000000287c500] Safepoint_lock - owner thread: 0x0000000026b02800
+[0x000000000287bf00] Threads_lock - owner thread: 0x0000000026b02800
+
+Heap:
+ PSYoungGen      total 148992K, used 69633K [0x000000071a400000, 0x0000000724a00000, 0x00000007c0000000)
+  eden space 128000K, 54% used [0x000000071a400000,0x000000071e800728,0x0000000722100000)
+  from space 20992K, 0% used [0x0000000723580000,0x0000000723580000,0x0000000724a00000)
+  to   space 20992K, 0% used [0x0000000722100000,0x0000000722100000,0x0000000723580000)
+ ParOldGen       total 339968K, used 0K [0x00000005cec00000, 0x00000005e3800000, 0x000000071a400000)
+  object space 339968K, 0% used [0x00000005cec00000,0x00000005cec00000,0x00000005e3800000)
+ Metaspace       used 18853K, capacity 20138K, committed 20352K, reserved 1067008K
+  class space    used 2656K, capacity 2898K, committed 2944K, reserved 1048576K
+
+Card table byte_map: [0x0000000011e40000,0x0000000012dd0000] byte_map_base: 0x000000000efca000
+
+Marking Bits: (ParMarkBitMap*) 0x000000006c0fa6c0
+ Begin Bits: [0x0000000014230000, 0x000000001be80000)
+ End Bits:   [0x000000001be80000, 0x0000000023ad0000)
+
+Polling page: 0x0000000000df0000
+
+CodeCache: size=245760Kb used=10258Kb max_used=10267Kb free=235501Kb
+ bounds [0x0000000002a80000, 0x0000000003490000, 0x0000000011a80000]
+ total_blobs=3952 nmethods=3293 adapters=570
+ compilation: enabled
+
+Compilation events (10 events):
+Event: 48.323 Thread 0x000000002545d800 3288       3       javafx.scene.control.ListCell::getListView (11 bytes)
+Event: 48.323 Thread 0x000000002545d800 nmethod 3288 0x0000000003485d10 code [0x0000000003485ea0, 0x00000000034862e8]
+Event: 48.327 Thread 0x000000002545d800 3290       3       com.sun.javafx.sg.prism.NGNode::checkBoundsInQuad (266 bytes)
+Event: 48.328 Thread 0x000000002545d800 nmethod 3290 0x0000000003488190 code [0x00000000034884a0, 0x000000000348a118]
+Event: 48.754 Thread 0x0000000026b3f800 3291       4       com.sun.javafx.css.PseudoClassState::getIndex (9 bytes)
+Event: 48.754 Thread 0x0000000026b3f800 nmethod 3291 0x000000000347b010 code [0x000000000347b160, 0x000000000347b1f8]
+Event: 48.792 Thread 0x000000002545d800 3292       1       javafx.scene.control.ListView$ListViewFocusModel::getItemCount (5 bytes)
+Event: 48.792 Thread 0x000000002545d800 nmethod 3292 0x0000000003485a50 code [0x0000000003485ba0, 0x0000000003485cb0]
+Event: 48.807 Thread 0x000000002545d800 3293       3       java.util.Arrays::sort (47 bytes)
+Event: 48.807 Thread 0x000000002545d800 nmethod 3293 0x0000000003485210 code [0x00000000034853c0, 0x0000000003485818]
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (10 events):
+Event: 20.687 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003182a1c method=com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(Ljavafx/event/Event;)V @ 51
+Event: 22.051 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003182a1c method=com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(Ljavafx/event/Event;)V @ 51
+Event: 23.391 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003182a1c method=com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(Ljavafx/event/Event;)V @ 51
+Event: 25.043 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003182a1c method=com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(Ljavafx/event/Event;)V @ 51
+Event: 26.536 Thread 0x0000000028854000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00000000031f9950 method=javafx.scene.CssStyleHelper.transitionToState(Ljavafx/scene/Node;)V @ 331
+Event: 26.920 Thread 0x0000000028835000 Uncommon trap: reason=unstable_if action=reinterpret pc=0x00000000033fd374 method=com.sun.javafx.sg.prism.NGNode.renderRectClip(Lcom/sun/prism/Graphics;Lcom/sun/javafx/sg/prism/NGRectangle;)V @ 82
+Event: 47.396 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003458620 method=javafx.scene.Node.buildEventDispatchChain(Ljavafx/event/EventDispatchChain;)Ljavafx/event/EventDispatchChain; @ 44
+Event: 47.396 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003458620 method=javafx.scene.Node.buildEventDispatchChain(Ljavafx/event/EventDispatchChain;)Ljavafx/event/EventDispatchChain; @ 44
+Event: 47.396 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003458620 method=javafx.scene.Node.buildEventDispatchChain(Ljavafx/event/EventDispatchChain;)Ljavafx/event/EventDispatchChain; @ 44
+Event: 47.397 Thread 0x0000000028854000 Uncommon trap: reason=class_check action=maybe_recompile pc=0x0000000003458620 method=javafx.scene.Node.buildEventDispatchChain(Ljavafx/event/EventDispatchChain;)Ljavafx/event/EventDispatchChain; @ 44
+
+Internal exceptions (10 events):
+Event: 0.338 Thread 0x0000000028854000 Exception <a 'java/lang/NullPointerException'> (0x000000071b915930) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\prims\jvm.cpp, line 1390]
+Event: 0.371 Thread 0x0000000028854000 Exception <a 'java/lang/ArrayIndexOutOfBoundsException'> (0x000000071bcff400) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\runtime\sharedRuntime.cpp, line 605]
+Event: 0.371 Thread 0x0000000028854000 Exception <a 'java/lang/ArrayIndexOutOfBoundsException'> (0x000000071bd00100) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\runtime\sharedRuntime.cpp, line 605]
+Event: 0.371 Thread 0x0000000028854000 Exception <a 'java/lang/ArrayIndexOutOfBoundsException'> (0x000000071bd014e0) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\runtime\sharedRuntime.cpp, line 605]
+Event: 0.400 Thread 0x0000000028854000 Exception <a 'java/lang/ArrayIndexOutOfBoundsException'> (0x000000071bfe4ed8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\runtime\sharedRuntime.cpp, line 605]
+Event: 0.400 Thread 0x0000000028854000 Exception <a 'java/lang/ArrayIndexOutOfBoundsException'> (0x000000071bfe5ed8) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\runtime\sharedRuntime.cpp, line 605]
+Event: 0.401 Thread 0x0000000028854000 Exception <a 'java/lang/ArrayIndexOutOfBoundsException'> (0x000000071bfe7748) thrown at [C:\re\workspace\8-2-build-windows-amd64-cygwin\jdk8u111\7883\hotspot\src\share\vm\runtime\sharedRuntime.cpp, line 605]
+Event: 0.416 Thread 0x0000000028854000 Implicit null exception at 0x0000000002cdecf5 to 0x0000000002cdeeed
+Event: 0.590 Thread 0x0000000028854000 Implicit null exception at 0x0000000002e3d6ea to 0x0000000002e3dc51
+Event: 0.596 Thread 0x0000000028854000 Implicit null exception at 0x0000000002e93b30 to 0x0000000002e94071
+
+Events (10 events):
+Event: 47.396 Thread 0x0000000028854000 DEOPT UNPACKING pc=0x0000000002ac582a sp=0x0000000029facfe8 mode 2
+Event: 47.396 Thread 0x0000000028854000 Uncommon trap: trap_request=0xffffffde fr.pc=0x0000000003458620
+Event: 47.396 Thread 0x0000000028854000 DEOPT PACKING pc=0x0000000003458620 sp=0x0000000029fad030
+Event: 47.396 Thread 0x0000000028854000 DEOPT UNPACKING pc=0x0000000002ac582a sp=0x0000000029facfe8 mode 2
+Event: 47.396 Thread 0x0000000028854000 Uncommon trap: trap_request=0xffffffde fr.pc=0x0000000003458620
+Event: 47.396 Thread 0x0000000028854000 DEOPT PACKING pc=0x0000000003458620 sp=0x0000000029fad180
+Event: 47.396 Thread 0x0000000028854000 DEOPT UNPACKING pc=0x0000000002ac582a sp=0x0000000029fad138 mode 2
+Event: 47.397 Thread 0x0000000028854000 Uncommon trap: trap_request=0xffffffde fr.pc=0x0000000003458620
+Event: 47.397 Thread 0x0000000028854000 DEOPT PACKING pc=0x0000000003458620 sp=0x0000000029fad030
+Event: 47.397 Thread 0x0000000028854000 DEOPT UNPACKING pc=0x0000000002ac582a sp=0x0000000029facfe8 mode 2
+
+
+Dynamic libraries:
+0x00007ff6c8d40000 - 0x00007ff6c8d77000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\java.exe
+0x00007fffe6a80000 - 0x00007fffe6ce8000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007fffe53e0000 - 0x00007fffe54a9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007fffe4420000 - 0x00007fffe4818000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007fffe4b60000 - 0x00007fffe4c14000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007fffe4aa0000 - 0x00007fffe4b49000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007fffe52a0000 - 0x00007fffe5346000 	C:\WINDOWS\System32\sechost.dll
+0x00007fffe5ce0000 - 0x00007fffe5df8000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007fffe5800000 - 0x00007fffe59c7000 	C:\WINDOWS\System32\USER32.dll
+0x00007fffe3fd0000 - 0x00007fffe3ff7000 	C:\WINDOWS\System32\win32u.dll
+0x00007fffe5cb0000 - 0x00007fffe5cdb000 	C:\WINDOWS\System32\GDI32.dll
+0x00007fffe4170000 - 0x00007fffe429c000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007fffe40c0000 - 0x00007fffe4163000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007fffe3bd0000 - 0x00007fffe3d1b000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007fffc7a10000 - 0x00007fffc7ca4000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.7019_none_3e06ffa0e335b8a8\COMCTL32.dll
+0x00007fffe5230000 - 0x00007fffe5261000 	C:\WINDOWS\System32\IMM32.DLL
+0x000000006b800000 - 0x000000006b8d2000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\msvcr100.dll
+0x000000006b8e0000 - 0x000000006c17a000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\server\jvm.dll
+0x00007fffe4d90000 - 0x00007fffe4d98000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007fffd7c70000 - 0x00007fffd7ca5000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007fffd7f20000 - 0x00007fffd7f2a000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007fffdcbf0000 - 0x00007fffdcbfb000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007fffe5c30000 - 0x00007fffe5ca4000 	C:\WINDOWS\System32\WS2_32.dll
+0x000000006b7b0000 - 0x000000006b7bf000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\verify.dll
+0x000000006b780000 - 0x000000006b7a9000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\java.dll
+0x000000006b760000 - 0x000000006b776000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\zip.dll
+0x00007fffe5e00000 - 0x00007fffe654f000 	C:\WINDOWS\System32\SHELL32.dll
+0x00007fffe3d20000 - 0x00007fffe3e8b000 	C:\WINDOWS\System32\wintypes.dll
+0x00007fffe6660000 - 0x00007fffe69eb000 	C:\WINDOWS\System32\combase.dll
+0x00007fffe17d0000 - 0x00007fffe202d000 	C:\WINDOWS\SYSTEM32\windows.storage.dll
+0x00007fffe6560000 - 0x00007fffe6652000 	C:\WINDOWS\System32\SHCORE.dll
+0x00007fffe5790000 - 0x00007fffe57f7000 	C:\WINDOWS\System32\shlwapi.dll
+0x00007fffe3af0000 - 0x00007fffe3b19000 	C:\WINDOWS\SYSTEM32\profapi.dll
+0x00007fff7d6b0000 - 0x00007fff7d79f000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\msvcr120.dll
+0x00007fff82900000 - 0x00007fff829a6000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\msvcp120.dll
+0x000000006b430000 - 0x000000006b452000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\prism_d3d.dll
+0x00007fffbeb10000 - 0x00007fffbecc0000 	C:\WINDOWS\system32\d3d9.dll
+0x00007fffe1120000 - 0x00007fffe1150000 	C:\WINDOWS\SYSTEM32\dwmapi.dll
+0x00007fffe0f50000 - 0x00007fffe0f93000 	C:\WINDOWS\SYSTEM32\dxcore.dll
+0x00007fffe08a0000 - 0x00007fffe094a000 	C:\WINDOWS\system32\uxtheme.dll
+0x00007fffdcc00000 - 0x00007fffdccc4000 	C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_d471cab2f241c3c2\nvldumdx.dll
+0x00007fffe32f0000 - 0x00007fffe3303000 	C:\WINDOWS\SYSTEM32\msasn1.dll
+0x00007fffdcbb0000 - 0x00007fffdcbeb000 	C:\WINDOWS\SYSTEM32\cryptnet.dll
+0x00007fffe42a0000 - 0x00007fffe4417000 	C:\WINDOWS\System32\CRYPT32.dll
+0x00007fffe30f0000 - 0x00007fffe30fc000 	C:\WINDOWS\SYSTEM32\cryptbase.dll
+0x00007fffe3190000 - 0x00007fffe31f5000 	C:\WINDOWS\SYSTEM32\wldp.dll
+0x00007fffdc750000 - 0x00007fffdc8cb000 	C:\WINDOWS\SYSTEM32\drvstore.dll
+0x00007fffe3790000 - 0x00007fffe37bd000 	C:\WINDOWS\SYSTEM32\devobj.dll
+0x00007fffe37e0000 - 0x00007fffe3837000 	C:\WINDOWS\SYSTEM32\cfgmgr32.dll
+0x00007fffe3e90000 - 0x00007fffe3f0f000 	C:\WINDOWS\System32\wintrust.dll
+0x00007fffe5270000 - 0x00007fffe5290000 	C:\WINDOWS\System32\imagehlp.dll
+0x00007fffe3290000 - 0x00007fffe32ab000 	C:\WINDOWS\SYSTEM32\CRYPTSP.dll
+0x00007fffe28b0000 - 0x00007fffe28ea000 	C:\WINDOWS\system32\rsaenh.dll
+0x00007fffe3f20000 - 0x00007fffe3fc5000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007fffe3ac0000 - 0x00007fffe3aea000 	C:\WINDOWS\SYSTEM32\bcrypt.dll
+0x00007fffd86d0000 - 0x00007fffdc464000 	C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_d471cab2f241c3c2\nvgpucomp64.dll
+0x00007fffe54c0000 - 0x00007fffe5657000 	C:\WINDOWS\System32\ole32.dll
+0x00007fffd7cb0000 - 0x00007fffd7d8e000 	C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_d471cab2f241c3c2\NvMemMapStoragex.dll
+0x00007fffe3890000 - 0x00007fffe38ee000 	C:\WINDOWS\SYSTEM32\POWRPROF.dll
+0x00007fffe3870000 - 0x00007fffe3884000 	C:\WINDOWS\SYSTEM32\UMPDC.dll
+0x00007fff7fde0000 - 0x00007fff828e5000 	C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_d471cab2f241c3c2\nvd3dumx.dll
+0x00007fffde630000 - 0x00007fffde693000 	C:\WINDOWS\SYSTEM32\directxdatabasehelper.dll
+0x00007fffe2950000 - 0x00007fffe296b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x000000006b3e0000 - 0x000000006b423000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\glass.dll
+0x00007fffe59d0000 - 0x00007fffe5ac2000 	C:\WINDOWS\System32\COMDLG32.dll
+0x00007fffe5b50000 - 0x00007fffe5c27000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007fffe4c20000 - 0x00007fffe4d7e000 	C:\WINDOWS\System32\MSCTF.dll
+0x00007fffe2f10000 - 0x00007fffe2f42000 	C:\WINDOWS\SYSTEM32\gpapi.dll
+0x00007fff8a8f0000 - 0x00007fff8aaa7000 	C:\WINDOWS\System32\DriverStore\FileRepository\nv_dispi.inf_amd64_d471cab2f241c3c2\nvppex.dll
+0x000000006b3c0000 - 0x000000006b3d4000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\javafx_font.dll
+0x00007fffdf5e0000 - 0x00007fffdf847000 	C:\WINDOWS\SYSTEM32\dwrite.dll
+0x00007fffe56c0000 - 0x00007fffe5770000 	C:\WINDOWS\System32\clbcatq.dll
+0x00007fffdf3a0000 - 0x00007fffdf5d0000 	C:\WINDOWS\SYSTEM32\WindowsCodecs.dll
+0x00007fffbf680000 - 0x00007fffbf6da000 	C:\WINDOWS\system32\dataexchange.dll
+0x00007fffd7a20000 - 0x00007fffd7c64000 	C:\WINDOWS\system32\twinapi.appcore.dll
+0x00007fffc6ef0000 - 0x00007fffc6f1c000 	C:\Program Files\Common Files\Microsoft Shared\Ink\rtscom.dll
+0x00007fffc63e0000 - 0x00007fffc6527000 	C:\WINDOWS\SYSTEM32\textinputframework.dll
+0x00007fffe0770000 - 0x00007fffe0897000 	C:\WINDOWS\SYSTEM32\CoreMessaging.dll
+0x00007fffdd800000 - 0x00007fffddae2000 	C:\WINDOWS\SYSTEM32\CoreUIComponents.dll
+0x000000006b3a0000 - 0x000000006b3b1000 	C:\Program Files\Java\jdk1.8.0_111\jre\bin\prism_common.dll
+0x00007fffd0f80000 - 0x00007fffd11c2000 	C:\WINDOWS\SYSTEM32\dbghelp.dll
+
+VM Arguments:
+jvm_args: -Dfile.encoding=UTF-8 
+java_command: C:\Users\User\Documents\NetBeansProjects\MyEmailClient\dist\run1595365527\MyEmailClient.jar
+java_class_path (initial): C:\Users\User\Documents\NetBeansProjects\MyEmailClient\dist\run1595365527\MyEmailClient.jar
+Launcher Type: SUN_STANDARD
+
+Environment Variables:
+PATH=C:\ProgramData\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Users\User\AppData\Local\Microsoft\WindowsApps;
+USERNAME=User
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10.0 , 64 bit Build 26100 (10.0.26100.7019)
+
+CPU:total 12 (12 cores per cpu, 1 threads per core) family 25 model 97 stepping 2, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, mmxext, 3dnowpref, lzcnt, sse4a, tsc, tscinvbit, tscinv, bmi1
+
+Memory: 4k page, physical 32585320k(23364072k free), swap 34682472k(23575756k free)
+
+vm_info: Java HotSpot(TM) 64-Bit Server VM (25.111-b14) for windows-amd64 JRE (1.8.0_111-b14), built on Sep 22 2016 19:24:05 by "java_re" with MS VC++ 10.0 (VS2010)
+
+time: Fri Dec 05 15:47:06 2025
+elapsed time: 49 seconds (0d 0h 0m 49s)
+
